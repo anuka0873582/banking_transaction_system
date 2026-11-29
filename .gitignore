@@ -1,0 +1,7 @@
+*.o
+server_app
+client_app
+bank.db
+bank.db-shm
+bank.db-wal
+*.log
